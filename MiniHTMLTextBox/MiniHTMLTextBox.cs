@@ -347,6 +347,7 @@ namespace DG.MiniHTMLTextBox
         /// Illegal patterns setter
         /// </summary>
         [Category("MiniHTMLTextBox")]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
         public string[] IllegalPatterns
         {
             get { return _illegalPatterns; }
