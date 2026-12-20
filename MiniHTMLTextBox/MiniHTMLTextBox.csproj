@@ -8,10 +8,10 @@
     <ImportWindowsDesktopTargets>true</ImportWindowsDesktopTargets>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
     <AssemblyName>MiniHTMLTextBox</AssemblyName>
-    <Version>1.0.30115.6</Version>
-    <AssemblyVersion>1.0.30115.6</AssemblyVersion>
-    <FileVersion>1.0.30115.6</FileVersion>
-    <PackageVersion>1.0.30115.6</PackageVersion>
+    <Version>1.0.32420.6</Version>
+    <AssemblyVersion>1.0.32420.6</AssemblyVersion>
+    <FileVersion>1.0.32420.6</FileVersion>
+    <PackageVersion>1.0.32420.6</PackageVersion>
     <Title>MiniHTMLTextBox</Title>
     <Description>Minimal .NET WinForms HTML editor</Description>
     <Product>MiniHTMLTextBox</Product>
@@ -31,7 +31,7 @@
     <RepositoryType>git</RepositoryType>
   </PropertyGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'net40'">
-    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net40" Version="1.0.3" PrivateAssets="All"/>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net40" Version="1.0.3" PrivateAssets="All" />
   </ItemGroup>
   <ItemGroup>
     <Compile Update="MiniHTMLTextBox.cs">

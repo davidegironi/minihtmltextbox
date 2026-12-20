@@ -10,12 +10,12 @@
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
     <Authors>Davide Gironi</Authors>
     <Company>DG</Company>
-    <Version>1.0.30115.6</Version>
-    <AssemblyVersion>1.0.30115.6</AssemblyVersion>
-    <FileVersion>1.0.30115.6</FileVersion>
+    <Version>1.0.32420.6</Version>
+    <AssemblyVersion>1.0.32420.6</AssemblyVersion>
+    <FileVersion>1.0.32420.6</FileVersion>
   </PropertyGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'net40'">
-    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net40" Version="1.0.3" PrivateAssets="All"/>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net40" Version="1.0.3" PrivateAssets="All" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\MiniHTMLTextBox\MiniHTMLTextBox.csproj" />
