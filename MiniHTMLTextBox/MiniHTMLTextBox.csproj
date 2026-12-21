@@ -8,10 +8,10 @@
     <ImportWindowsDesktopTargets>true</ImportWindowsDesktopTargets>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
     <AssemblyName>MiniHTMLTextBox</AssemblyName>
-    <Version>1.0.32420.6</Version>
-    <AssemblyVersion>1.0.32420.6</AssemblyVersion>
-    <FileVersion>1.0.32420.6</FileVersion>
-    <PackageVersion>1.0.32420.6</PackageVersion>
+    <Version>1.0.32421.7</Version>
+    <AssemblyVersion>1.0.32421.7</AssemblyVersion>
+    <FileVersion>1.0.32421.7</FileVersion>
+    <PackageVersion>1.0.32421.7</PackageVersion>
     <Title>MiniHTMLTextBox</Title>
     <Description>Minimal .NET WinForms HTML editor</Description>
     <Product>MiniHTMLTextBox</Product>
